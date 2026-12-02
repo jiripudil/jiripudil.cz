@@ -7,13 +7,13 @@
 		"node": ">=26.0"
 	},
 	"dependencies": {
-		"@astrojs/rss": "4.0.19",
-		"@astrojs/sitemap": "3.7.6",
+		"@astrojs/rss": "4.0.20",
+		"@astrojs/sitemap": "3.7.7",
 		"@fontsource-variable/libre-franklin": "^5.3.0",
 		"@fontsource-variable/montserrat": "^5.3.0",
 		"@iconify-json/fa6-brands": "^1.2.6",
 		"@iconify-json/fa6-solid": "^1.2.4",
-		"astro": "7.4.13",
+		"astro": "7.4.14",
 		"astro-favicons": "^3.1.8",
 		"astro-icon": "^1.2.0",
 		"normalize.css": "^8.0.1"
