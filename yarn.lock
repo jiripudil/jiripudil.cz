@@ -487,16 +487,16 @@ __metadata:
   linkType: hard
 
 "@fontsource-variable/libre-franklin@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource-variable/libre-franklin@npm:5.3.0"
-  checksum: 10/d09957460531f52830bebf9e82168fbb8faa59470ae6acd58d3dc911e439b74cb863207693909211bd973cdcb61a0bb81032e0c2bcb7cdcc8776a8d777b89fcd
+  version: 5.3.1
+  resolution: "@fontsource-variable/libre-franklin@npm:5.3.1"
+  checksum: 10/335cbf9eef2fb9472d85281464e289665074d773e09a33e6c796fa4faeb0d314b6186d2808807c3bddb81e7331d34ff186247a7e635554dd3ea1a0e0d783406e
   languageName: node
   linkType: hard
 
 "@fontsource-variable/montserrat@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource-variable/montserrat@npm:5.3.0"
-  checksum: 10/237f64c164b1355acd1c742d59a29b47027594f8d6efd95e26f2b755fc817669671dbca3fc32f4486df559fb8ffd00ddc6537afc9910712874b4c34fa7a95a3f
+  version: 5.3.1
+  resolution: "@fontsource-variable/montserrat@npm:5.3.1"
+  checksum: 10/07b954c71ca97eec5af7a9249f7bd239cebdd5edbcc4ea39ff346e0909ee3fb3847848bd007ce4019ca19300bc8b237b328bece3b16ac4658fc4cc7989c65d4f
   languageName: node
   linkType: hard
 
