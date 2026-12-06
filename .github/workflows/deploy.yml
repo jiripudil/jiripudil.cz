@@ -29,7 +29,7 @@ jobs:
         with:
           name: dist-files
           path: dist/
-      - uses: crazy-max/ghaction-github-pages@v5.0.0
+      - uses: crazy-max/ghaction-github-pages@v5.1.0
         with:
           target_branch: gh-pages
           keep_history: false
