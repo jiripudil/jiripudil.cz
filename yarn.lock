@@ -486,17 +486,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/libre-franklin@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource-variable/libre-franklin@npm:5.3.0"
-  checksum: 10/d09957460531f52830bebf9e82168fbb8faa59470ae6acd58d3dc911e439b74cb863207693909211bd973cdcb61a0bb81032e0c2bcb7cdcc8776a8d777b89fcd
+"@fontsource-variable/libre-franklin@npm:^6.0.0":
+  version: 6.0.3
+  resolution: "@fontsource-variable/libre-franklin@npm:6.0.3"
+  checksum: 10/0098b3c110ef98c0861a9816982a5c23b0e974d983f30348b845b916651c769a90d3d0defd84c6d5dfc00b034df889bca59a43a613d6e3ce53092b0d7a105b58
   languageName: node
   linkType: hard
 
-"@fontsource-variable/montserrat@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource-variable/montserrat@npm:5.3.0"
-  checksum: 10/237f64c164b1355acd1c742d59a29b47027594f8d6efd95e26f2b755fc817669671dbca3fc32f4486df559fb8ffd00ddc6537afc9910712874b4c34fa7a95a3f
+"@fontsource-variable/montserrat@npm:^6.0.0":
+  version: 6.0.2
+  resolution: "@fontsource-variable/montserrat@npm:6.0.2"
+  checksum: 10/b9f680b3f7d81193a03a7780c76b4bb940719e8a2c1ab1aeba31e4ae4e2d80400cea21a2d176f4a45ba402bc5b66ac641d0afe19f1814cccf4184684eadd91ff
   languageName: node
   linkType: hard
 
@@ -2820,8 +2820,8 @@ __metadata:
   dependencies:
     "@astrojs/rss": "npm:4.0.19"
     "@astrojs/sitemap": "npm:3.7.6"
-    "@fontsource-variable/libre-franklin": "npm:^5.3.0"
-    "@fontsource-variable/montserrat": "npm:^5.3.0"
+    "@fontsource-variable/libre-franklin": "npm:^6.0.0"
+    "@fontsource-variable/montserrat": "npm:^6.0.0"
     "@iconify-json/fa6-brands": "npm:^1.2.6"
     "@iconify-json/fa6-solid": "npm:^1.2.4"
     "@types/node": "npm:^26.6.6"
